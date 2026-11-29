@@ -10,6 +10,23 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      mermaid.initialize({ startOnLoad: true, theme: 'dark', themeVariables: {
+        primaryColor: '#1e3a5f',
+        primaryTextColor: '#fff',
+        primaryBorderColor: '#3b82f6',
+        lineColor: '#64748b',
+        secondaryColor: '#1e5f3a',
+        tertiaryColor: '#5f4a1e',
+        background: '#0a0a0f',
+        mainBkg: '#12121a',
+        secondBkg: '#1e1e2e',
+        tertiaryBkg: '#24242f'
+      }});
+    });
+  </script>
 
   <style>
     :root {
@@ -225,6 +242,7 @@
       <nav>
         <a href="#sobre-mi">About</a>
         <a href="#skills">Skills</a>
+        <a href="#governance-stack">Governance Stack</a>
         <a href="#proyectos">Projects</a>
         <a href="#experiencia">Experience</a>
         <a href="#contacto">Contact</a>
@@ -277,6 +295,169 @@
             <div class="label">Hackathon Score</div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Governance Stack -->
+  <section id="governance-stack" style="padding: 100px 0; background: radial-gradient(ellipse at center, rgba(139,92,246,0.05) 0%, transparent 70%);">
+    <div class="container">
+      <div class="section-label">Governance Stack</div>
+      <h2 class="section-title">Governance for Agentic Systems</h2>
+      <p class="section-subtitle">
+        Modern AI systems can reason, plan, and act. What they still lack is verifiable governance.
+        This portfolio explores five complementary layers of agentic governance through executable systems,
+        measurable outcomes, and auditable evidence.
+      </p>
+
+      <!-- Thesis -->
+      <div class="glass-card fade-in" style="padding: 40px; margin-bottom: 48px; text-align: center; border-color: rgba(139,92,246,0.3);">
+        <blockquote style="font-size: 20px; font-weight: 500; color: var(--text); line-height: 1.6; max-width: 800px; margin: 0 auto;">
+          <span style="color: var(--accent);">"Agents don't need more intelligence. They need verifiable governance."</span>
+        </blockquote>
+      </div>
+
+      <!-- Architecture Diagram -->
+      <div class="glass-card fade-in delay-1" style="padding: 40px; margin-bottom: 48px;">
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 24px; text-align: center;">Architecture: Decision → Action → Memory → Constitution → Evaluation</h3>
+        <div class="mermaid" style="text-align: center;">
+flowchart TB
+    subgraph DECISION["🧠 Decision Governance"]
+        GP[GhostProof<br/>Policy Engine<br/>C + SQLite<br/>p99=500ns]
+        GP_IN[Actor + Action + Resource + Context]
+        GP_OUT[ALLOW / DENY<br/>+ Evidence Record]
+        GP_IN --> GP --> GP_OUT
+    end
+
+    subgraph ACTION["🛡️ Action Governance"]
+        RS[Runtime Sentinel<br/>Action Monitoring<br/>Evidence Collection]
+        RS_IN[Agent Actions]
+        RS_OUT[Audited Actions<br/>+ Evidence]
+        RS_IN --> RS --> RS_OUT
+    end
+
+    subgraph MEMORY["🧩 Memory Governance"]
+        MN[Mnemosyne<br/>Memory + Evidence<br/>Verifiable Trails]
+        MN_IN[Agent Memories]
+        MN_OUT[Governed Memories<br/>+ Provenance]
+        MN_IN --> MN --> MN_OUT
+    end
+
+    subgraph GOVERNANCE["📜 Constitutional Governance"]
+        AG[Aegis<br/>Constitutional Runtime<br/>MVP Validated]
+        AG_IN[Constitutional Rules]
+        AG_OUT[Enforced Policies<br/>+ Compliance Ledger]
+        AG_IN --> AG --> AG_OUT
+    end
+
+    subgraph EVALUATION["🎯 Agent Evaluation"]
+        ER[EROS AI<br/>Orchestration & Evaluation<br/>#BuildHybridAI 2026]
+        ER_IN[Agent Configs + Scenarios]
+        ER_OUT[Benchmarks + Reports<br/>+ Confidence Gates]
+        ER_IN --> ER --> ER_OUT
+    end
+
+    GP_OUT -.->|Evidence| RS
+    RS_OUT -.->|Evidence| MN
+    MN_OUT -.->|Provenance| AG
+    AG_OUT -.->|Compliance| ER
+
+    classDef decision fill:#1e3a5f,stroke:#3b82f6,stroke-width:2px,color:#fff
+    classDef action fill:#1e5f3a,stroke:#22c55e,stroke-width:2px,color:#fff
+    classDef memory fill:#5f4a1e,stroke:#f59e0b,stroke-width:2px,color:#fff
+    classDef governance fill:#5f1e3a,stroke:#ef4444,stroke-width:2px,color:#fff
+    classDef evaluation fill:#4a1e5f,stroke:#a855f7,stroke-width:2px,color:#fff
+
+    class GP,GP_IN,GP_OUT decision
+    class RS,RS_IN,RS_OUT action
+    class MN,MN_IN,MN_OUT memory
+    class AG,AG_IN,AG_OUT governance
+    class ER,ER_IN,ER_OUT evaluation
+        </div>
+      </div>
+
+      <!-- Stack Table -->
+      <div class="glass-card fade-in delay-2" style="padding: 40px; overflow-x: auto;">
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 24px; text-align: center;">The Stack</h3>
+        <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+          <thead>
+            <tr style="border-bottom: 2px solid var(--border);">
+              <th style="padding: 12px; text-align: left; font-weight: 700; color: var(--accent);">Layer</th>
+              <th style="padding: 12px; text-align: left; font-weight: 700; color: var(--accent);">Project</th>
+              <th style="padding: 12px; text-align: left; font-weight: 700; color: var(--accent);">Role</th>
+              <th style="padding: 12px; text-align: left; font-weight: 700; color: var(--accent);">Key Validation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 16px 12px; vertical-align: middle;">
+                <span style="display: inline-flex; align-items: center; gap: 8px; background: rgba(59,130,246,0.1); color: #93c5fd; border: 1px solid rgba(59,130,246,0.3); padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 600; font-family: 'JetBrains Mono', monospace;">
+                  <i class="fas fa-brain"></i> Decision
+                </span>
+              </td>
+              <td style="padding: 16px 12px;">
+                <a href="https://github.com/raulrodriguezmesia-blip/ghostproof-runtime-poc" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: 600;">GhostProof</a>
+              </td>
+              <td style="padding: 16px 12px; color: var(--sub);">Policy Engine (ns-latency, C, SQLite)</td>
+              <td style="padding: 16px 12px; color: var(--sub);">p99=500ns, 9/9 scenarios, QNX-ready</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 16px 12px; vertical-align: middle;">
+                <span style="display: inline-flex; align-items: center; gap: 8px; background: rgba(34,197,94,0.1); color: #86efac; border: 1px solid rgba(34,197,94,0.3); padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 600; font-family: 'JetBrains Mono', monospace;">
+                  <i class="fas fa-shield-alt"></i> Action
+                </span>
+              </td>
+              <td style="padding: 16px 12px;">
+                <a href="https://github.com/raulrodriguezmesia-blip/runtime-sentinel" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: 600;">Runtime Sentinel</a>
+              </td>
+              <td style="padding: 16px 12px; color: var(--sub);">Action Governance & Monitoring</td>
+              <td style="padding: 16px 12px; color: var(--sub);">p99=33µs, tamper detection, policy decay</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 16px 12px; vertical-align: middle;">
+                <span style="display: inline-flex; align-items: center; gap: 8px; background: rgba(245,158,11,0.1); color: #fcd34d; border: 1px solid rgba(245,158,11,0.3); padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 600; font-family: 'JetBrains Mono', monospace;">
+                  <i class="fas fa-puzzle-piece"></i> Memory
+                </span>
+              </td>
+              <td style="padding: 16px 12px;">
+                <a href="https://github.com/raulrodriguezmesia-blip/mnemosyne" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: 600;">Mnemosyne</a>
+              </td>
+              <td style="padding: 16px 12px; color: var(--sub);">Memory Governance + Evidence</td>
+              <td style="padding: 16px 12px; color: var(--sub);">Multi-agent consensus, ContextCon 2027</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 16px 12px; vertical-align: middle;">
+                <span style="display: inline-flex; align-items: center; gap: 8px; background: rgba(239,68,68,0.1); color: #fca5a5; border: 1px solid rgba(239,68,68,0.3); padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 600; font-family: 'JetBrains Mono', monospace;">
+                  <i class="fas fa-scroll"></i> Governance
+                </span>
+              </td>
+              <td style="padding: 16px 12px;">
+                <a href="https://github.com/raulrodriguezmesia-blip/aegis-governance-runtime" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: 600;">Aegis</a>
+              </td>
+              <td style="padding: 16px 12px; color: var(--sub);">Constitutional Governance Runtime</td>
+              <td style="padding: 16px 12px; color: var(--sub);">Hash-chained ledger, 55 tests, MVP</td>
+            </tr>
+            <tr>
+              <td style="padding: 16px 12px; vertical-align: middle;">
+                <span style="display: inline-flex; align-items: center; gap: 8px; background: rgba(168,85,247,0.1); color: #e9d5ff; border: 1px solid rgba(168,85,247,0.3); padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 600; font-family: 'JetBrains Mono', monospace;">
+                  <i class="fas fa-chart-line"></i> Evaluation
+                </span>
+              </td>
+              <td style="padding: 16px 12px;">
+                <a href="https://github.com/raulrodriguezmesia-blip/eros-ai" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: 600;">EROS AI</a>
+              </td>
+              <td style="padding: 16px 12px; color: var(--sub);">Agent Orchestration & Evaluation</td>
+              <td style="padding: 16px 12px; color: var(--sub);">151/151 tests, #BuildHybridAI 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- CTA -->
+      <div style="text-align: center; margin-top: 48px; padding: 0 24px;">
+        <a href="https://github.com/raulrodriguezmesia-blip" target="_blank" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+          <i class="fab fa-github"></i> View All Repositories on GitHub
+        </a>
       </div>
     </div>
   </section>
